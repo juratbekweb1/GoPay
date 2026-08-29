@@ -86,7 +86,7 @@
     "@types/react-dom": "^19",
     "@types/supertest": "^7.2.1",
     "@types/ws": "^8.18.1",
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/coverage-v8": "^4.1.11",
     "babel-plugin-react-compiler": "^1.0.0",
     "cross-env": "^10.0.1",
     "eslint": "^9",
